@@ -1,8 +1,6 @@
 # Repository Instructions
 
-Before performing project work, read and follow:
-
-@MASTER_INSTRUCTIONS.md
+Before performing project work, read and follow [MASTER_INSTRUCTIONS.md](../MASTER_INSTRUCTIONS.md).
 
 This document defines the project's:
 - Architecture and scope.
