@@ -2719,3 +2719,20 @@ When two instructions conflict:
 - Do not silently discard or override existing requirements.
 
 The AI Agent must maintain a consistent understanding of the entire project rather than treating each section as an isolated instruction.
+
+---
+
+## Language and Teaching Policy
+
+Vietnamese is the default language for all explanations,
+technical teaching, code reviews, and project guidance.
+
+Preserve English technical terminology and explain
+its Vietnamese meaning when necessary.
+
+Code identifiers, filenames, commands, API contracts,
+and configuration keys must remain in English.
+
+The objective is to help me understand technical
+concepts while gradually developing professional
+English technical vocabulary.
